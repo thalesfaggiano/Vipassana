@@ -28,9 +28,9 @@ O arquivo mostra o presente. O histórico do Git mostra a impermanência.
 ## Remoto
 
 - Push só quando eu pedir.
-- O remoto é privado. Confirme isso antes do primeiro push.
-- Se eu pedir para torná-lo público, lembre que todo o histórico vai junto e peça confirmação.
-- Se eu incluir dados íntimos de outra pessoa, avise antes do commit.
+- O remoto é público: todo push fica visível na hora, com o histórico inteiro.
+- Se houver algo íntimo, meu ou de outra pessoa, avise antes do commit. Depois dele, não há como tirar sem reescrever o histórico.
+- Antes de cada push, liste os commits que vão sair.
 
 ## Conversa
 
